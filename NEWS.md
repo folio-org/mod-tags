@@ -1,3 +1,13 @@
+## v3.0.2 2026-12-11
+
+### Tech Debt
+* Use `folio-spring-parent` to pin Liquibase to `4.33.0` to resolve the Liquibase 5 licensing issue ([MODTAG-151](https://folio-org.atlassian.net/browse/MODTAG-151))
+
+### Dependencies
+* Replace `spring-boot-starter-parent` `4.1.1` with `folio-spring-parent` `10.0.4`
+* Bump `folio-spring-base` from `10.0.1` to `10.0.4`
+* Pin `liquibase-core` to `4.33.0`
+
 ## v3.0.1 2026-10-20
 
 ### Breaking changes
