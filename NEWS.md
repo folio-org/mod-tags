@@ -1,3 +1,6 @@
+## v3.1.0 In progress
+* Add DeployConfig.json (ADR-0013 Configuration Management) ([MODTAG-146](https://folio-org.atlassian.net/browse/MODTAG-146))
+
 ## v3.0.0 2026-04-16
 
 ### Breaking changes
